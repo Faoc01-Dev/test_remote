@@ -7,3 +7,4 @@ st.write(f"{celsius} C son {fahrenheit} F")
 
 # cambio de celsius a kelvin
 print("Nuevo cambio para validar manejo de ramas, cambio de celsius a kelvin")
+print("Se añaden nuevas funcionalidades, cambio de celsius a kelvin")
